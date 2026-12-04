@@ -2,7 +2,7 @@
 Contributors: PerS
 Tags: search, semantic search, embeddings, rag, ai
 Requires at least: 7.0.3
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.3
 Requires Plugins: loupe-search, ai
 Stable tag: 0.2.0

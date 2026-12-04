@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [Unreleased]
+
+### Changed
+
+- Tested up to WordPress 7.2.
+
 ## [0.2.0] - 2026-11-21
 
 ### Fixed
